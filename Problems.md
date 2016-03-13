@@ -25,3 +25,13 @@ COMPENSATION PROBLEMS
 CONTROL PROBLEMS
 
 * Cart positioning
+* Oscillations damping
+
+***
+
+CONTROL STRATEGIES
+
+* PID
+* PPC
+* MPC
+* LQC
