@@ -1,11 +1,5 @@
 # # Problems
 
-CALIBRATION PROBLEMS
-* test
-* abc
-
-
-***
 
 IDENTIFICATION PROBLEMS
 
@@ -24,14 +18,17 @@ COMPENSATION PROBLEMS
 
 CONTROL PROBLEMS
 
-* Cart positioning
+* Cart positioning control
 * Oscillations damping
+* Cart speed control
 
 ***
 
 CONTROL STRATEGIES
 
-* PID
-* PPC
+* PID Control
+* Pole Placement Control
 * MPC
+* Hinf
+* Adaptive
 * LQC
